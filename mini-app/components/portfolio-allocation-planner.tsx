@@ -2,9 +2,9 @@
 
 import { useState } from "react";
 import { v4 as uuidv4 } from "uuid";
+import { Input } from "@/components/ui/input";
+import { Button } from "@/components/ui/button";
 import {
-  Input,
-  Button,
   Dialog,
   DialogContent,
   DialogHeader,
@@ -12,7 +12,7 @@ import {
   DialogDescription,
   DialogFooter,
   DialogTrigger,
-} from "@/components/ui";
+} from "@/components/ui/dialog";
 import {
   Table,
   TableHeader,
